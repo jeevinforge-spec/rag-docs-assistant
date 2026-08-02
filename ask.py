@@ -48,6 +48,10 @@ Answer:"""
     print(f"\n(Sources: {', '.join(set(sources))})")
 
 if __name__ == "__main__":
-    ask("How do I authenticate requests to the API?")
-    print("\n" + "="*60)
-    ask("What happens if my webhook endpoint fails?")
+    print("TaskFlow Docs Assistant (type 'quit' to exit)\n")
+    while True:
+        user_question = input("Ask a question: ")
+        if user_question.lower() == "quit":
+            break
+        ask(user_question)
+        print("\n" + "="*60 + "\n")
